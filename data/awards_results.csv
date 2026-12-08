@@ -1,0 +1,329 @@
+event,category,movie,note
+gotham_nom,Outstanding Lead Performance,"Your Mother, Your Mother, Your Mother",Mahershala Ali
+gotham_nom,Outstanding Lead Performance,Possible Love,Jeon Do-yeon
+gotham_nom,Outstanding Lead Performance,Wild Horse Nine,John Malkovich
+gotham_nom,Outstanding Lead Performance,Clarissa,Sophie Okonedo
+gotham_nom,Outstanding Lead Performance,Elsinore,Andrew Scott
+gotham_nom,Outstanding Supporting Performance,The Invite,Penelope Cruz
+gotham_nom,Outstanding Supporting Performance,Paper Tiger,Adam Driver
+gotham_nom,Outstanding Supporting Performance,Artificial,Andrew Garfield
+gotham_nom,Outstanding Supporting Performance,Primetime,Skyler Gisondo
+gotham_nom,Outstanding Supporting Performance,Fatherland,Sandra Huller
+gotham_nom,Outstanding Supporting Performance,All of a Sudden,Tao Okamoto
+gotham_nom,Best Feature,Clarissa,
+gotham_nom,Best Feature,Club Kid,
+gotham_nom,Best Feature,The Invite,
+gotham_nom,Best Feature,Paper Tiger,
+gotham_nom,Best Feature,Primetime,
+gotham_nom,Best Feature,"Your Mother, Your Mother, Your Mother",
+gotham_nom,Best Director,All of a Sudden,Ryusuke Hamaguchi
+gotham_nom,Breakthrough Director,Blue Heron,Sophy Romvari
+gotham_nom,Breakthrough Director,Club Kid,Jordan Firstman
+gotham_nom,Breakthrough Performer,"Your Mother, Your Mother, Your Mother",Adia
+gotham_nom,Breakthrough Performer,Clarissa,India Amarteifio
+gotham_nom,Breakthrough Performer,La Bola Negra,Guitarricadelafuente
+gotham_nom,Best Screenplay,Possible Love,Original Screenplay
+gotham_nom,Best Screenplay,Wild Horse Nine,Original Screenplay
+gotham_nom,Best Screenplay,All of a Sudden,Adapted Screenplay
+gotham_nom,Best Screenplay,Clarissa,Adapted Screenplay
+gotham_nom,Best Screenplay,The Invite,Adapted Screenplay
+gotham_nom,Best Screenplay,Primetime,Adapted Screenplay
+gotham_nom,International Feature,All of a Sudden,
+gotham_nom,International Feature,Blue Heron,
+gotham_nom,International Feature,Fatherland,
+gotham_nom,International Feature,Possible Love,
+gotham_nom,Documentary Feature,A Fox Under a Pink Moon,
+gotham_nom,Documentary Feature,NAZA,
+gotham_nom,Documentary Feature,You Can See Everything,
+aarp_nom,Best Movie for Grownups,The Invite,
+aarp_nom,Best Movie for Grownups,The Odyssey,
+aarp_nom,Best Movie for Grownups,Wild Horse Nine,
+aarp_nom,Best Actress,Clarissa,Sophie Okonedo
+aarp_nom,Best Actor,Digger,Tom Cruise
+aarp_nom,Best Actor,The Odyssey,Matt Damon
+aarp_nom,Best Actor,Wild Horse Nine,John Malkovich
+aarp_nom,Best Actor,Elsinore,Andrew Scott
+aarp_nom,Best Supporting Actress,La Bola Negra,Glenn Close
+aarp_nom,Best Supporting Actress,Elsinore,Olivia Colman
+aarp_nom,Best Supporting Actress,The Invite,Penelope Cruz
+aarp_nom,Best Supporting Actress,Wild Horse Nine,Parker Posey
+aarp_nom,Best Supporting Actor,The Odyssey,John Leguizamo
+aarp_nom,Best Supporting Actor,The Invite,Edward Norton
+aarp_nom,Best Director,Paper Tiger,James Gray
+aarp_nom,Best Director,Wild Horse Nine,Martin McDonagh
+aarp_nom,Best Director,The Odyssey,Christopher Nolan
+aarp_nom,Best Screenwriter,I Play Rocky,Peter Gamble
+aarp_nom,Best Screenwriter,Paper Tiger,James Gray
+aarp_nom,Best Screenwriter,The Invite,Will McCormack and Rashida Jones
+aarp_nom,Best Screenwriter,Wild Horse Nine,Martin McDonagh
+aarp_nom,Best Ensemble,Behemoth!,
+aarp_nom,Best Ensemble,La Bola Negra,
+aarp_nom,Best Ensemble,The Odyssey,
+aarp_nom,Best Intergenerational Film,I Play Rocky,
+aarp_nom,Best Intergenerational Film,La Bola Negra,
+aarp_nom,Best Period Film,Elsinore,
+aarp_nom,Best Period Film,I Play Rocky,
+aarp_nom,Best Documentary,You Can See Everything,
+aarp_nom,Best Foreign-Language Film,All of a Sudden,
+aarp_nom,Best Foreign-Language Film,Fatherland,
+aarp_nom,Best Foreign-Language Film,La Bola Negra,
+aarp_nom,Best Foreign-Language Film,Possible Love,
+gotham_nom,Gotham Audience Award,Project Hail Mary,
+gotham_nom,Gotham Audience Award,Backrooms,
+gotham_nom,Gotham Audience Award,La Bola Negra,
+gotham_nom,Gotham Audience Award,The Invite,
+gotham_nom,Gotham Audience Award,You Can See Everything,
+gotham_nom,Gotham Audience Award,Obsession,
+gotham_win,Best Feature,The Invite,
+gotham_win,International Feature,Possible Love,Tie with Ben'Imana
+gotham_win,Documentary Feature,A Fox Under a Pink Moon,
+gotham_win,Best Screenplay,Possible Love,Original Screenplay
+gotham_win,Best Screenplay,Clarissa,Adapted Screenplay
+gotham_win,Outstanding Lead Performance,Wild Horse Nine,John Malkovich
+gotham_win,Outstanding Supporting Performance,The Invite,Penelope Cruz
+gotham_win,Breakthrough Performer,"Your Mother, Your Mother, Your Mother",Adia
+gotham_win,Gotham Audience Award,La Bola Negra,
+spirit_nom,Best Feature,Club Kid,
+spirit_nom,Best Feature,The Invite,
+spirit_nom,Best Feature,"Your Mother, Your Mother, Your Mother",
+spirit_nom,Best Director,"Your Mother, Your Mother, Your Mother",Bassam Tariq
+spirit_nom,Best Director,The Invite,Olivia Wilde
+spirit_nom,Best Lead Performance,"Your Mother, Your Mother, Your Mother",Mahershala Ali
+spirit_nom,Best Lead Performance,Obsession,Inde Navarrette
+spirit_nom,Best Supporting Performance,"Your Mother, Your Mother, Your Mother",John Cho
+spirit_nom,Best Supporting Performance,The Invite,Penelope Cruz
+spirit_nom,Best Supporting Performance,Primetime,Skyler Gisondo
+spirit_nom,Best Breakthrough Performance,Club Kid,Reggie Absolom
+spirit_nom,Best Breakthrough Performance,"Your Mother, Your Mother, Your Mother",Adia
+spirit_nom,First Screenplay,Obsession,Curry Barker
+spirit_nom,Cinematography,"Your Mother, Your Mother, Your Mother",Katelin Arizmendi
+spirit_nom,Cinematography,Backrooms,Jeremy Cox
+spirit_nom,Cinematography,Club Kid,Adam Newport-Berra
+spirit_nom,Editing,"Your Mother, Your Mother, Your Mother",Cam McLauchlin
+spirit_nom,Documentary Feature,NAZA,Best Documentary
+spirit_nom,Documentary Feature,You Can See Everything,Best Documentary
+spirit_nom,International Feature,All of a Sudden,
+spirit_nom,International Feature,Clarissa,
+spirit_nom,International Feature,Fjord,
+nyfcc_win,Best Film,You Can See Everything,
+nyfcc_win,Best Director,Paper Tiger,James Gray
+nyfcc_win,Best Actress,Possible Love,Jeon Do-yeon
+nyfcc_win,Best Screenplay,Possible Love,Lee Chang-dong and Oh Jung-mi
+nyfcc_win,Best Foreign-Language Film,All of a Sudden,Best International Film
+nyfcc_win,Best First Film,Blue Heron,Sophy Romvari
+nbr_win,Best Film,Project Hail Mary,
+nbr_win,Top 10 Films,Club Kid,
+nbr_win,Top 10 Films,The Further Misadventures of Cliff Booth,
+nbr_win,Top 10 Films,Heart of the Beast,
+nbr_win,Top 10 Films,I Play Rocky,
+nbr_win,Top 10 Films,The Odyssey,
+nbr_win,Top 10 Films,Paper Tiger,
+nbr_win,Top 10 Films,Wild Horse Nine,
+nbr_win,Top 10 Films,You Can See Everything,
+nbr_win,Best Director,Project Hail Mary,Phil Lord and Christopher Miller
+nbr_win,Best Actor,Wild Horse Nine,John Malkovich
+nbr_win,Best Supporting Actor,Wild Horse Nine,Steve Buscemi
+nbr_win,Best Supporting Actress,Paper Tiger,Scarlett Johansson
+nbr_win,Best Directorial Debut,Club Kid,Jordan Firstman
+nbr_win,Breakthrough Performance,I Play Rocky,Anthony Ippolito
+nbr_win,Best Screenplay,Wild Horse Nine,Original Screenplay - Martin McDonagh
+nbr_win,Best Screenplay,Project Hail Mary,Adapted Screenplay - Drew Goddard
+nbr_win,Best Cinematography,The Odyssey,Hoyte van Hoytema
+nbr_win,NBR Freedom of Expression,NAZA,
+nbr_win,Top 5 Foreign Films,Possible Love,
+nbr_win,Top 10 Independent Films,"Your Mother, Your Mother, Your Mother",
+lafca_win,Best Film,Possible Love,
+lafca_win,Best Director,All of a Sudden,Ryusuke Hamaguchi
+lafca_win,Best Lead Performance,Possible Love,Jeon Do-yeon
+lafca_win,Best Lead Performance,Elsinore,Andrew Scott
+lafca_win,Best Supporting Performance,All of a Sudden,Tao Okamoto
+lafca_win,Best Screenplay,Possible Love,Lee Chang-dong and Oh Jung-mi
+lafca_win,Outstanding Achievement in Cinematography,Fatherland,Lukasz Zal
+lafca_win,Best Documentary,You Can See Everything,
+cca_nom,Best Picture,Dune: Part Three,
+cca_nom,Best Picture,Elsinore,
+cca_nom,Best Picture,I Play Rocky,
+cca_nom,Best Picture,The Invite,
+cca_nom,Best Picture,La Bola Negra,
+cca_nom,Best Picture,The Odyssey,
+cca_nom,Best Picture,Possible Love,
+cca_nom,Best Picture,Project Hail Mary,
+cca_nom,Best Picture,Wild Horse Nine,
+cca_nom,Best Picture,You Can See Everything,
+cca_nom,Best Director,La Bola Negra,"Javier Calvo, Javier Ambrossi"
+cca_nom,Best Director,You Can See Everything,"Nathan Fielder, Lance Oppenheim"
+cca_nom,Best Director,Wild Horse Nine,Martin McDonagh
+cca_nom,Best Director,The Odyssey,Christopher Nolan
+cca_nom,Best Director,Dune: Part Three,Denis Villeneuve
+cca_nom,Best Director,The Invite,Olivia Wilde
+cca_nom,Best Actor,The Odyssey,Matt Damon
+cca_nom,Best Actor,Project Hail Mary,Ryan Gosling
+cca_nom,Best Actor,I Play Rocky,Anthony Ippolito
+cca_nom,Best Actor,Wild Horse Nine,John Malkovich
+cca_nom,Best Actor,Elsinore,Andrew Scott
+cca_nom,Best Actress,Possible Love,Jeon Do-yeon
+cca_nom,Best Actress,Obsession,Inde Navarrette
+cca_nom,Best Actress,The Invite,Olivia Wilde
+cca_nom,Best Supporting Actor,Artificial,Andrew Garfield
+cca_nom,Best Supporting Actor,La Bola Negra,Guitarricadelafuente
+cca_nom,Best Supporting Actor,The Odyssey,John Leguizamo
+cca_nom,Best Supporting Actor,The Odyssey,Robert Pattinson
+cca_nom,Best Supporting Actor,Wild Horse Nine,Sam Rockwell
+cca_nom,Best Supporting Actress,The Invite,Penelope Cruz
+cca_nom,Best Supporting Actress,The Odyssey,Anne Hathaway
+cca_nom,Best Supporting Actress,The Odyssey,Samantha Morton
+cca_nom,Best Supporting Actress,All of a Sudden,Tao Okamoto
+cca_nom,Best Supporting Actress,You Can See Everything,Amanda Seyfried
+cca_nom,Young Actor/Actress,Club Kid,Reggie Absolom
+cca_nom,Young Actor/Actress,Fjord,Vanessa Ceban
+cca_nom,Young Actor/Actress,Behemoth!,Alexa Swinton
+cca_nom,Acting Ensemble,Club Kid,Best Casting and Ensemble
+cca_nom,Acting Ensemble,I Play Rocky,Best Casting and Ensemble
+cca_nom,Acting Ensemble,La Bola Negra,Best Casting and Ensemble
+cca_nom,Acting Ensemble,The Odyssey,Best Casting and Ensemble
+cca_nom,Acting Ensemble,Wild Horse Nine,Best Casting and Ensemble
+cca_nom,Best Original Screenplay,Obsession,Curry Barker
+cca_nom,Best Original Screenplay,Club Kid,Jordan Firstman
+cca_nom,Best Original Screenplay,I Play Rocky,Peter Gamble
+cca_nom,Best Original Screenplay,Wild Horse Nine,Martin McDonagh
+cca_nom,Best Original Screenplay,Artificial,Simon Rich
+cca_nom,Best Adapted Screenplay,La Bola Negra,
+cca_nom,Best Adapted Screenplay,Project Hail Mary,
+cca_nom,Best Adapted Screenplay,All of a Sudden,
+cca_nom,Best Adapted Screenplay,The Invite,
+cca_nom,Best Adapted Screenplay,The Odyssey,
+cca_nom,Best Adapted Screenplay,Dune: Part Three,
+cca_nom,Cinematography,Digger,
+cca_nom,Cinematography,Dune: Part Three,
+cca_nom,Cinematography,La Bola Negra,
+cca_nom,Cinematography,The Odyssey,
+cca_nom,Cinematography,Project Hail Mary,
+cca_nom,Editing,Dune: Part Three,
+cca_nom,Editing,La Bola Negra,
+cca_nom,Editing,Obsession,
+cca_nom,Editing,The Odyssey,
+cca_nom,Editing,Project Hail Mary,
+cca_nom,Editing,You Can See Everything,
+cca_nom,Costume Design,Dune: Part Three,
+cca_nom,Costume Design,La Bola Negra,
+cca_nom,Costume Design,The Odyssey,
+cca_nom,Production Design,Backrooms,
+cca_nom,Production Design,Digger,
+cca_nom,Production Design,Dune: Part Three,
+cca_nom,Production Design,The Odyssey,
+cca_nom,Production Design,Project Hail Mary,
+cca_nom,Score,Behemoth!,
+cca_nom,Score,Godzilla Minus Zero,
+cca_nom,Score,La Bola Negra,
+cca_nom,Score,The Odyssey,
+cca_nom,Score,Project Hail Mary,
+cca_nom,Score,You Can See Everything,
+cca_nom,Song,Behemoth!,Your God Is Sleeping
+cca_nom,Song,La Bola Negra,La Nieve
+cca_nom,Song,The Odyssey,When I'm Home
+cca_nom,Song,Toy Story 5,"I Knew It, I Knew You"
+cca_nom,Hair/Makeup,28 Years Later: The Bone Temple,
+cca_nom,Hair/Makeup,Digger,
+cca_nom,Hair/Makeup,Dune: Part Three,
+cca_nom,Hair/Makeup,The Odyssey,
+cca_nom,Sound,Behemoth!,
+cca_nom,Sound,Dune: Part Three,
+cca_nom,Sound,Godzilla Minus Zero,
+cca_nom,Sound,The Odyssey,
+cca_nom,Sound,Project Hail Mary,
+cca_nom,Visual Effects,Dune: Part Three,
+cca_nom,Visual Effects,Godzilla Minus Zero,
+cca_nom,Visual Effects,The Odyssey,
+cca_nom,Visual Effects,Project Hail Mary,
+cca_nom,Stunt Design,Dune: Part Three,
+cca_nom,Stunt Design,The Further Misadventures of Cliff Booth,
+cca_nom,Stunt Design,Godzilla Minus Zero,
+cca_nom,Stunt Design,The Odyssey,
+cca_nom,Stunt Design,Spider-Man: Brand New Day,
+cca_nom,Animated Feature,Toy Story 5,
+cca_nom,Comedy Feature,Club Kid,
+cca_nom,Comedy Feature,The Invite,
+cca_nom,Comedy Feature,Wild Horse Nine,
+cca_nom,Foreign-Language Film,All of a Sudden,
+cca_nom,Foreign-Language Film,Fatherland,
+cca_nom,Foreign-Language Film,Fjord,
+cca_nom,Foreign-Language Film,La Bola Negra,
+cca_nom,Foreign-Language Film,Possible Love,
+globes_nom,Best Picture Drama,All of a Sudden,
+globes_nom,Best Picture Drama,Club Kid,
+globes_nom,Best Picture Drama,Fjord,
+globes_nom,Best Picture Drama,La Bola Negra,
+globes_nom,Best Picture Drama,The Odyssey,
+globes_nom,Best Picture Drama,Possible Love,
+globes_nom,Best Picture Musical/Comedy,I Play Rocky,
+globes_nom,Best Picture Musical/Comedy,Obsession,
+globes_nom,Best Picture Musical/Comedy,Project Hail Mary,
+globes_nom,Best Picture Musical/Comedy,The Invite,
+globes_nom,Best Picture Musical/Comedy,Wild Horse Nine,
+globes_nom,Best Animated Feature,Toy Story 5,
+globes_nom,Best Foreign Film,All of a Sudden,
+globes_nom,Best Foreign Film,Fatherland,
+globes_nom,Best Foreign Film,Fjord,
+globes_nom,Best Foreign Film,La Bola Negra,
+globes_nom,Best Foreign Film,Possible Love,
+globes_nom,Best Actress Drama,Possible Love,Jeon Do-yeon
+globes_nom,Best Actress Drama,All of a Sudden,Virginie Efira
+globes_nom,Best Actress Drama,Fjord,Renate Reinsve
+globes_nom,Best Actor Drama,The Odyssey,Matt Damon
+globes_nom,Best Actor Drama,Behemoth!,Pedro Pascal
+globes_nom,Best Actor Drama,Primetime,Robert Pattinson
+globes_nom,Best Actor Drama,Elsinore,Andrew Scott
+globes_nom,Best Actor Drama,Fjord,Sebastian Stan
+globes_nom,Best Actress Musical/Comedy,Obsession,Inde Navarrette
+globes_nom,Best Actress Musical/Comedy,The Invite,Olivia Wilde
+globes_nom,Best Actor Musical/Comedy,Artificial,Yura Borisov
+globes_nom,Best Actor Musical/Comedy,Digger,Tom Cruise
+globes_nom,Best Actor Musical/Comedy,Project Hail Mary,Ryan Gosling
+globes_nom,Best Actor Musical/Comedy,I Play Rocky,Anthony Ippolito
+globes_nom,Best Actor Musical/Comedy,Wild Horse Nine,John Malkovich
+globes_nom,Best Actor Musical/Comedy,The Invite,Seth Rogen
+globes_nom,Best Supporting Actress,The Invite,Penelope Cruz
+globes_nom,Best Supporting Actress,The Odyssey,Anne Hathaway
+globes_nom,Best Supporting Actress,Fatherland,Sandra Huller
+globes_nom,Best Supporting Actress,The Odyssey,Samantha Morton
+globes_nom,Best Supporting Actress,All of a Sudden,Tao Okamoto
+globes_nom,Best Supporting Actor,Artificial,Andrew Garfield
+globes_nom,Best Supporting Actor,La Bola Negra,Guitarricadelafuente
+globes_nom,Best Supporting Actor,The Odyssey,John Leguizamo
+globes_nom,Best Supporting Actor,The Invite,Edward Norton
+globes_nom,Best Supporting Actor,Wild Horse Nine,Sam Rockwell
+globes_nom,Best Director,La Bola Negra,Javier Calvo and Javier Ambrossi
+globes_nom,Best Director,Digger,Alejandro G. Inarritu
+globes_nom,Best Director,Wild Horse Nine,Martin McDonagh
+globes_nom,Best Director,The Odyssey,Christopher Nolan
+globes_nom,Best Director,The Invite,Olivia Wilde
+globes_nom,Best Screenplay,La Bola Negra,
+globes_nom,Best Screenplay,Possible Love,
+globes_nom,Best Screenplay,All of a Sudden,
+globes_nom,Best Screenplay,The Invite,
+globes_nom,Best Screenplay,Wild Horse Nine,
+globes_nom,Best Score,Artificial,Damon Albarn
+globes_nom,Best Score,Behemoth!,The Behemoth! Collective
+globes_nom,Best Score,The Odyssey,Ludwig Goransson
+globes_nom,Best Score,Project Hail Mary,Daniel Pemberton
+globes_nom,Best Score,La Bola Negra,Raul Refree
+globes_nom,Best Score,Dune: Part Three,Hans Zimmer
+globes_nom,Best Song,Toy Story 5,"I Knew It, I Knew You"
+globes_nom,Best Song,La Bola Negra,La Nieve
+globes_nom,Best Song,The Odyssey,When I'm Home
+globes_nom,Best Song,Behemoth!,Your God Is Sleeping
+globes_nom,Cinematic and Box Office Achievement,Backrooms,
+globes_nom,Cinematic and Box Office Achievement,Godzilla Minus Zero,
+globes_nom,Cinematic and Box Office Achievement,Obsession,
+globes_nom,Cinematic and Box Office Achievement,The Odyssey,
+globes_nom,Cinematic and Box Office Achievement,Spider-Man: Brand New Day,
+globes_nom,Cinematic and Box Office Achievement,Toy Story 5,
+globes_nom,Cinematic and Box Office Achievement,You Can See Everything,
+gotham_win,Special Category,La Bola Negra,Gotham Vanguard Tribute (Eliott's ruling: scored as Special Category)
+gotham_win,Special Category,Obsession,Gotham Spotlight Tribute - Inde Navarrette (Eliott's ruling)
+gotham_win,Special Category,Ink,Gotham Director Tribute - Danny Boyle (Eliott's ruling)
+gotham_win,Special Category,Elsinore,Gotham Legacy Tribute (Eliott's ruling)
+nbr_win,Top 10 Films,Project Hail Mary,Ranked #1 of Top 10 (Eliott's ruling: scores in addition to Best Film)
+spirit_nom,International First Feature,Blue Heron,Best International First Feature - new category (Eliott's ruling)
+lafca_win,Best Music Score,Behemoth!,The Behemoth! Collective (Eliott's ruling)
+lafca_win,Best Production Design,Backrooms,Danny Vermette (Eliott's ruling)

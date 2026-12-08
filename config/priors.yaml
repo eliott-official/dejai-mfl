@@ -1,0 +1,44 @@
+# Pre-release priors – used for projections only (never for banked points).
+# gross_m   = expected DOMESTIC gross ($M) by 14 Mar 2027 (Box Office Mojo basis)
+# no1_weeks = expected weekends at No. 1
+# metascore / letterboxd = expected final score, used only until a real score exists
+# After release the projection blends this prior with the actual run rate,
+# shifting fully to actuals over ~3 weeks. Edit freely – the next update picks it up.
+# Last reviewed: 24 Nov 2026.
+
+"Avengers: Doomsday":
+  gross_m: 900        # tracking: $375-424M opening; Endgame 2.4x, Infinity War 2.6x multiplier
+  no1_weeks: 4        # holiday run, only Jumanji (Christmas) opens >$50M before March
+  metascore: 70
+  letterboxd: 3.7
+"Dune: Part Three":
+  gross_m: 300        # tracking: $85-115M opening; Part Two did 3.4x its opening
+  no1_weeks: 0        # opens against Doomsday
+  metascore: 80
+  letterboxd: 4.0
+Werwulf:
+  gross_m: 75         # ~$15-25M Christmas opening; Nosferatu comp
+  metascore: 75
+  letterboxd: 3.6
+Artificial:
+  gross_m: 25         # limited Dec 25, wide Jan 8 (Neon)
+The Further Misadventures of Cliff Booth:
+  gross_m: 20         # IMAX-only (mostly AMC) for 2 weeks, Netflix on Dec 23. Netflix may not report grosses.
+  metascore: 78
+  letterboxd: 3.9
+Hershey:
+  gross_m: 15         # Angel Studios wide release, Nov 25
+Behemoth!:
+  gross_m: 12         # Searchlight platform release from Dec 4
+Elsinore:
+  gross_m: 10         # Focus, Dec 24
+Ink:
+  gross_m: 8          # Danny Boyle, Dec 11
+A Long Winter:
+  gross_m: 3          # MUBI: NY Dec 4, wider Jan 22
+Look Back:
+  gross_m: 3          # US release Jan 15 (after the Metacritic lock)
+Madden:
+  gross_m: 1          # limited + Prime Video same day (Nov 18). Amazon may not report grosses.
+A Fox Under a Pink Moon:
+  gross_m: 0.3        # Kino Lorber documentary

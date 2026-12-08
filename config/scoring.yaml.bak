@@ -1,0 +1,171 @@
+# Vulture Movies Fantasy League – Season 6 (2026–27) scoring, transcribed from the official rules.
+box_office:
+  window_start: 2026-10-02        # released before this -> no box-office points
+  per_million: 1
+  bonuses: {25: 10, 50: 15, 75: 15, 100: 20, 125: 15, 150: 15, 175: 15, 200: 25}
+  per_week_at_no1: 20
+  end_date: 2027-03-14             # projections count gross earned up to Oscars night
+
+critics:                          # Metascore, locked on lock_date
+  lock_date: 2027-01-04
+  bands: [[90, 100], [80, 70], [70, 40], [60, 20], [50, 10], [40, 0], [20, -5], [0, -10]]
+
+audience:                         # Letterboxd average (1 decimal as displayed), locked on lock_date
+  lock_date: 2027-03-01
+  requires_metascore: true
+  display_decimals: 1
+  bands: [[4.0, 100], [3.5, 70], [3.0, 40], [2.5, 10], [2.0, 0], [1.0, -5], [0.0, -10]]
+
+projection:
+  prior_weight_days: 10            # after release, weight on the pre-release prior = exp(-days/10)
+  bo_tau_days: 10                  # run length; ~2.2x opening weekend at a 3.0 Letterboxd
+  bo_tau_per_lb_star: 5            # +5 days per star above 3.0 (~2.9x at 3.8)
+  meta_sd_min: 1.5
+  meta_sd_scale: 15
+  meta_sd_prior: 10
+  lb_sd_min: 0.03
+  lb_sd_scale: 1.5
+  lb_sd_prior: 0.35
+  lb_drift_unreleased: -0.10
+
+# Awards. tiers = {points: [categories]}; "other" = any unlisted category; "any" = every category.
+awards:
+  gotham_nom:
+    name: Gotham Awards Nominations
+    date: 2026-10-27
+    tiers:
+      10: [Best Screenplay, Breakthrough Director, Breakthrough Performer, Documentary Feature, International Feature, Gotham Audience Award]
+      15: [Best Feature, Best Director, Outstanding Lead Performance, Outstanding Supporting Performance]
+  aarp_nom:
+    name: AARP Movies for Grownups Nominations
+    date: 2026-11-23
+    tiers:
+      10: [Best Movie for Grownups]
+    other: 5
+  gotham_win:
+    name: Gotham Awards
+    date: 2026-11-30
+    tiers:
+      15: [Best Screenplay, Breakthrough Director, Breakthrough Performer, Documentary Feature, International Feature, Special Category, Gotham Audience Award]
+      25: [Best Feature, Best Director, Outstanding Lead Performance, Outstanding Supporting Performance]
+  spirit_nom:
+    name: Independent Spirit Nominations
+    date: 2026-12-02
+    tiers:
+      5: [First Feature, First Screenplay, Documentary Feature, International Feature, Cinematography, Editing, John Cassavetes Award]
+      15: [Best Feature, Best Director, Best Lead Performance, Best Supporting Performance, Best Breakthrough Performance, Best Screenplay]
+  globes_nom:
+    name: Golden Globe Nominations
+    date: 2026-12-07
+    tiers:
+      20: [Best Picture Drama, Best Picture Musical/Comedy]
+      15: [Cinematic and Box Office Achievement, Best Director, Best Actor Drama, Best Actress Drama, Best Actor Musical/Comedy, Best Actress Musical/Comedy, Best Supporting Actor, Best Supporting Actress, Best Screenplay, Best Foreign Film, Best Animated Feature, Best Score, Best Song]
+  cca_nom:
+    name: Critics Choice Nominations
+    date: 2026-12-04
+    tiers:
+      15: &cca_major [Best Picture, Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Original Screenplay, Best Adapted Screenplay]
+      5: &cca_minor [Young Actor/Actress, Acting Ensemble, Cinematography, Editing, Costume Design, Production Design, Score, Song, Sound, Hair/Makeup, Visual Effects, Animated Feature, Comedy Feature, Foreign-Language Film, Stunt Design]
+  pga_doc_nom:
+    name: PGA Documentary Nominations
+    date: 2026-12-11
+    any: 15
+  oscar_shortlist:
+    name: Oscar Shortlists
+    date: 2026-12-15
+    any: 5
+  nsfc_win:
+    name: National Society of Film Critics
+    date: 2027-01-02
+    tiers:
+      20: [Best Picture]
+      10: [Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Screenplay, Best Cinematography]
+  cca_win:
+    name: Critics Choice Awards
+    date: 2027-01-03
+    tiers:
+      25: *cca_major
+      10: *cca_minor
+  nyfcc_win:
+    name: New York Film Critics Circle
+    date: 2026-12-01
+    tiers:
+      20: [Best Film]
+      10: [Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Screenplay, Best Animated Film, Best Cinematography, Best Nonfiction Film, Best Foreign-Language Film, Best First Film]
+  lafca_win:
+    name: LA Film Critics Association
+    date: 2026-12-06
+    tiers:
+      20: [Best Film]
+      10: [Best Director, Best Lead Performance, Best Supporting Performance, Best Screenplay, Best Animated Feature, Breakthrough Performance, Best Directorial Debut, Best Foreign-Language Film, Best Documentary, Best Ensemble, Outstanding Achievement in Cinematography]
+  nbr_win:
+    name: National Board of Review
+    date: 2026-12-02
+    tiers:
+      20: [Best Film]
+      15: [Top 10 Films]
+      10: [Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Acting by an Ensemble, Breakthrough Performance, Best Screenplay, Best Cinematography, Best Stunt Artistry, Best Editing, Best Production Design, Best Music Score, Best International Film, Spotlight Award, Best Documentary/Nonfiction Film, Best Animation, Top 5 Foreign Films, Best Directorial Debut, Top 5 Documentaries, Top 10 Independent Films, NBR Freedom of Expression]
+  sag_nom:
+    name: Actor Awards Nominations
+    date: 2027-01-06
+    tiers:
+      25: [Best Ensemble Cast]
+      20: [Best Male Actor, Best Female Actor, Best Supporting Male Actor, Best Supporting Female Actor]
+    other: 5
+  dga_nom: {name: DGA Nominations, date: 2027-01-07, any: 15}
+  pga_nom: {name: PGA Nominations, date: 2027-01-08, any: 15}
+  wga_nom: {name: WGA Nominations, date: 2027-01-08, any: 10}
+  globes_win:
+    name: Golden Globe Awards
+    date: 2027-01-10
+    tiers:
+      35: [Best Picture Drama, Best Picture Musical/Comedy]
+      25: [Cinematic and Box Office Achievement, Best Director, Best Actor Drama, Best Actress Drama, Best Actor Musical/Comedy, Best Actress Musical/Comedy, Best Supporting Actor, Best Supporting Actress, Best Screenplay, Best Foreign Film, Best Animated Feature, Best Score, Best Song]
+  aarp_win:
+    name: AARP Movies for Grownups Awards
+    date: 2027-01-09
+    tiers:
+      20: [Best Movie for Grownups]
+    other: 10
+  bafta_nom:
+    name: BAFTA Nominations
+    date: 2027-01-19
+    tiers:
+      20: &bafta_major [Best Picture, Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Original Screenplay, Best Adapted Screenplay]
+      10: [British Film, British Debut, Animated Film, Documentary Film, Film Not in the English Language, Casting, Children's and Family Film, Cinematography, Editing, Costume Design, Production Design, Original Score, Hair/Makeup, Special Visual Effects, Sound]
+  oscar_nom:
+    name: Oscar Nominations
+    date: 2027-01-21
+    tiers:
+      50: [Best Picture]
+      25: &oscar_major [Best Director, Best Actor, Best Actress, Best Supporting Actor, Best Supporting Actress, Best Original Screenplay, Best Adapted Screenplay, Best Animated Feature, Best Documentary Feature, Best International Feature]
+      15: &oscar_minor [Best Cinematography, Best Costume Design, Best Production Design, Best Hair/Makeup, Best Sound, Best Visual Effects, Best Film Editing, Best Original Song, Best Original Score, Best Casting]
+  dga_win: {name: DGA Awards, date: 2027-01-30, any: 30}
+  wga_win: {name: WGA Awards, date: 2027-02-13, any: 20}
+  bafta_win:
+    name: BAFTA Awards
+    date: 2027-02-21
+    tiers:
+      35: *bafta_major
+      20: [British Film, British Debut, Animated Film, Documentary Film, Film Not in the English Language, Casting, Cinematography, Editing, Costume Design, Production Design, Original Score, Hair/Makeup, Special Visual Effects, Sound]
+  pga_win: {name: PGA Awards, date: 2027-02-27, any: 30}
+  sag_win:
+    name: Actor Awards
+    date: 2027-02-28
+    tiers:
+      50: [Best Ensemble Cast]
+      35: [Best Male Actor, Best Female Actor, Best Supporting Male Actor, Best Supporting Female Actor]
+    other: 10
+  spirit_win:
+    name: Independent Spirit Awards
+    date: 2027-03-06
+    tiers:
+      25: [Best Feature, Best Director, Best Lead Performance, Best Supporting Performance, Best Breakthrough Performance, Best Screenplay]
+      10: [First Feature, First Screenplay, Documentary Feature, International Feature, Cinematography, Editing, John Cassavetes Award, Robert Altman Award]
+  oscar_win:
+    name: The Oscars
+    date: 2027-03-14
+    tiers:
+      100: [Best Picture]
+      75: *oscar_major
+      50: *oscar_minor

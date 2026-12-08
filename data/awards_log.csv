@@ -1,0 +1,329 @@
+movie,event,category,points
+"Your Mother, Your Mother, Your Mother",gotham_nom,Outstanding Lead Performance,15
+Possible Love,gotham_nom,Outstanding Lead Performance,15
+Wild Horse Nine,gotham_nom,Outstanding Lead Performance,15
+Clarissa,gotham_nom,Outstanding Lead Performance,15
+Elsinore,gotham_nom,Outstanding Lead Performance,15
+The Invite,gotham_nom,Outstanding Supporting Performance,15
+Paper Tiger,gotham_nom,Outstanding Supporting Performance,15
+Artificial,gotham_nom,Outstanding Supporting Performance,15
+Primetime,gotham_nom,Outstanding Supporting Performance,15
+Fatherland,gotham_nom,Outstanding Supporting Performance,15
+All of a Sudden,gotham_nom,Outstanding Supporting Performance,15
+Clarissa,gotham_nom,Best Feature,15
+Club Kid,gotham_nom,Best Feature,15
+The Invite,gotham_nom,Best Feature,15
+Paper Tiger,gotham_nom,Best Feature,15
+Primetime,gotham_nom,Best Feature,15
+"Your Mother, Your Mother, Your Mother",gotham_nom,Best Feature,15
+All of a Sudden,gotham_nom,Best Director,15
+Blue Heron,gotham_nom,Breakthrough Director,10
+Club Kid,gotham_nom,Breakthrough Director,10
+"Your Mother, Your Mother, Your Mother",gotham_nom,Breakthrough Performer,10
+Clarissa,gotham_nom,Breakthrough Performer,10
+La Bola Negra,gotham_nom,Breakthrough Performer,10
+Possible Love,gotham_nom,Best Screenplay,10
+Wild Horse Nine,gotham_nom,Best Screenplay,10
+All of a Sudden,gotham_nom,Best Screenplay,10
+Clarissa,gotham_nom,Best Screenplay,10
+The Invite,gotham_nom,Best Screenplay,10
+Primetime,gotham_nom,Best Screenplay,10
+All of a Sudden,gotham_nom,International Feature,10
+Blue Heron,gotham_nom,International Feature,10
+Fatherland,gotham_nom,International Feature,10
+Possible Love,gotham_nom,International Feature,10
+A Fox Under a Pink Moon,gotham_nom,Documentary Feature,10
+NAZA,gotham_nom,Documentary Feature,10
+You Can See Everything,gotham_nom,Documentary Feature,10
+The Invite,aarp_nom,Best Movie for Grownups,10
+The Odyssey,aarp_nom,Best Movie for Grownups,10
+Wild Horse Nine,aarp_nom,Best Movie for Grownups,10
+Clarissa,aarp_nom,Best Actress,5
+Digger,aarp_nom,Best Actor,5
+The Odyssey,aarp_nom,Best Actor,5
+Wild Horse Nine,aarp_nom,Best Actor,5
+Elsinore,aarp_nom,Best Actor,5
+La Bola Negra,aarp_nom,Best Supporting Actress,5
+Elsinore,aarp_nom,Best Supporting Actress,5
+The Invite,aarp_nom,Best Supporting Actress,5
+Wild Horse Nine,aarp_nom,Best Supporting Actress,5
+The Odyssey,aarp_nom,Best Supporting Actor,5
+The Invite,aarp_nom,Best Supporting Actor,5
+Paper Tiger,aarp_nom,Best Director,5
+Wild Horse Nine,aarp_nom,Best Director,5
+The Odyssey,aarp_nom,Best Director,5
+I Play Rocky,aarp_nom,Best Screenwriter,5
+Paper Tiger,aarp_nom,Best Screenwriter,5
+The Invite,aarp_nom,Best Screenwriter,5
+Wild Horse Nine,aarp_nom,Best Screenwriter,5
+Behemoth!,aarp_nom,Best Ensemble,5
+La Bola Negra,aarp_nom,Best Ensemble,5
+The Odyssey,aarp_nom,Best Ensemble,5
+I Play Rocky,aarp_nom,Best Intergenerational Film,5
+La Bola Negra,aarp_nom,Best Intergenerational Film,5
+Elsinore,aarp_nom,Best Period Film,5
+I Play Rocky,aarp_nom,Best Period Film,5
+You Can See Everything,aarp_nom,Best Documentary,5
+All of a Sudden,aarp_nom,Best Foreign-Language Film,5
+Fatherland,aarp_nom,Best Foreign-Language Film,5
+La Bola Negra,aarp_nom,Best Foreign-Language Film,5
+Possible Love,aarp_nom,Best Foreign-Language Film,5
+Project Hail Mary,gotham_nom,Gotham Audience Award,10
+Backrooms,gotham_nom,Gotham Audience Award,10
+La Bola Negra,gotham_nom,Gotham Audience Award,10
+The Invite,gotham_nom,Gotham Audience Award,10
+You Can See Everything,gotham_nom,Gotham Audience Award,10
+Obsession,gotham_nom,Gotham Audience Award,10
+The Invite,gotham_win,Best Feature,25
+Possible Love,gotham_win,International Feature,15
+A Fox Under a Pink Moon,gotham_win,Documentary Feature,15
+Possible Love,gotham_win,Best Screenplay,15
+Clarissa,gotham_win,Best Screenplay,15
+Wild Horse Nine,gotham_win,Outstanding Lead Performance,25
+The Invite,gotham_win,Outstanding Supporting Performance,25
+"Your Mother, Your Mother, Your Mother",gotham_win,Breakthrough Performer,15
+La Bola Negra,gotham_win,Gotham Audience Award,15
+Club Kid,spirit_nom,Best Feature,15
+The Invite,spirit_nom,Best Feature,15
+"Your Mother, Your Mother, Your Mother",spirit_nom,Best Feature,15
+"Your Mother, Your Mother, Your Mother",spirit_nom,Best Director,15
+The Invite,spirit_nom,Best Director,15
+"Your Mother, Your Mother, Your Mother",spirit_nom,Best Lead Performance,15
+Obsession,spirit_nom,Best Lead Performance,15
+"Your Mother, Your Mother, Your Mother",spirit_nom,Best Supporting Performance,15
+The Invite,spirit_nom,Best Supporting Performance,15
+Primetime,spirit_nom,Best Supporting Performance,15
+Club Kid,spirit_nom,Best Breakthrough Performance,15
+"Your Mother, Your Mother, Your Mother",spirit_nom,Best Breakthrough Performance,15
+Obsession,spirit_nom,First Screenplay,5
+"Your Mother, Your Mother, Your Mother",spirit_nom,Cinematography,5
+Backrooms,spirit_nom,Cinematography,5
+Club Kid,spirit_nom,Cinematography,5
+"Your Mother, Your Mother, Your Mother",spirit_nom,Editing,5
+NAZA,spirit_nom,Documentary Feature,5
+You Can See Everything,spirit_nom,Documentary Feature,5
+All of a Sudden,spirit_nom,International Feature,5
+Clarissa,spirit_nom,International Feature,5
+Fjord,spirit_nom,International Feature,5
+You Can See Everything,nyfcc_win,Best Film,20
+Paper Tiger,nyfcc_win,Best Director,10
+Possible Love,nyfcc_win,Best Actress,10
+Possible Love,nyfcc_win,Best Screenplay,10
+All of a Sudden,nyfcc_win,Best Foreign-Language Film,10
+Blue Heron,nyfcc_win,Best First Film,10
+Project Hail Mary,nbr_win,Best Film,20
+Club Kid,nbr_win,Top 10 Films,15
+The Further Misadventures of Cliff Booth,nbr_win,Top 10 Films,15
+Heart of the Beast,nbr_win,Top 10 Films,15
+I Play Rocky,nbr_win,Top 10 Films,15
+The Odyssey,nbr_win,Top 10 Films,15
+Paper Tiger,nbr_win,Top 10 Films,15
+Wild Horse Nine,nbr_win,Top 10 Films,15
+You Can See Everything,nbr_win,Top 10 Films,15
+Project Hail Mary,nbr_win,Best Director,10
+Wild Horse Nine,nbr_win,Best Actor,10
+Wild Horse Nine,nbr_win,Best Supporting Actor,10
+Paper Tiger,nbr_win,Best Supporting Actress,10
+Club Kid,nbr_win,Best Directorial Debut,10
+I Play Rocky,nbr_win,Breakthrough Performance,10
+Wild Horse Nine,nbr_win,Best Screenplay,10
+Project Hail Mary,nbr_win,Best Screenplay,10
+The Odyssey,nbr_win,Best Cinematography,10
+NAZA,nbr_win,NBR Freedom of Expression,10
+Possible Love,nbr_win,Top 5 Foreign Films,10
+"Your Mother, Your Mother, Your Mother",nbr_win,Top 10 Independent Films,10
+Possible Love,lafca_win,Best Film,20
+All of a Sudden,lafca_win,Best Director,10
+Possible Love,lafca_win,Best Lead Performance,10
+Elsinore,lafca_win,Best Lead Performance,10
+All of a Sudden,lafca_win,Best Supporting Performance,10
+Possible Love,lafca_win,Best Screenplay,10
+Fatherland,lafca_win,Outstanding Achievement in Cinematography,10
+You Can See Everything,lafca_win,Best Documentary,10
+Dune: Part Three,cca_nom,Best Picture,15
+Elsinore,cca_nom,Best Picture,15
+I Play Rocky,cca_nom,Best Picture,15
+The Invite,cca_nom,Best Picture,15
+La Bola Negra,cca_nom,Best Picture,15
+The Odyssey,cca_nom,Best Picture,15
+Possible Love,cca_nom,Best Picture,15
+Project Hail Mary,cca_nom,Best Picture,15
+Wild Horse Nine,cca_nom,Best Picture,15
+You Can See Everything,cca_nom,Best Picture,15
+La Bola Negra,cca_nom,Best Director,15
+You Can See Everything,cca_nom,Best Director,15
+Wild Horse Nine,cca_nom,Best Director,15
+The Odyssey,cca_nom,Best Director,15
+Dune: Part Three,cca_nom,Best Director,15
+The Invite,cca_nom,Best Director,15
+The Odyssey,cca_nom,Best Actor,15
+Project Hail Mary,cca_nom,Best Actor,15
+I Play Rocky,cca_nom,Best Actor,15
+Wild Horse Nine,cca_nom,Best Actor,15
+Elsinore,cca_nom,Best Actor,15
+Possible Love,cca_nom,Best Actress,15
+Obsession,cca_nom,Best Actress,15
+The Invite,cca_nom,Best Actress,15
+Artificial,cca_nom,Best Supporting Actor,15
+La Bola Negra,cca_nom,Best Supporting Actor,15
+The Odyssey,cca_nom,Best Supporting Actor,15
+The Odyssey,cca_nom,Best Supporting Actor,15
+Wild Horse Nine,cca_nom,Best Supporting Actor,15
+The Invite,cca_nom,Best Supporting Actress,15
+The Odyssey,cca_nom,Best Supporting Actress,15
+The Odyssey,cca_nom,Best Supporting Actress,15
+All of a Sudden,cca_nom,Best Supporting Actress,15
+You Can See Everything,cca_nom,Best Supporting Actress,15
+Club Kid,cca_nom,Young Actor/Actress,5
+Fjord,cca_nom,Young Actor/Actress,5
+Behemoth!,cca_nom,Young Actor/Actress,5
+Club Kid,cca_nom,Acting Ensemble,5
+I Play Rocky,cca_nom,Acting Ensemble,5
+La Bola Negra,cca_nom,Acting Ensemble,5
+The Odyssey,cca_nom,Acting Ensemble,5
+Wild Horse Nine,cca_nom,Acting Ensemble,5
+Obsession,cca_nom,Best Original Screenplay,15
+Club Kid,cca_nom,Best Original Screenplay,15
+I Play Rocky,cca_nom,Best Original Screenplay,15
+Wild Horse Nine,cca_nom,Best Original Screenplay,15
+Artificial,cca_nom,Best Original Screenplay,15
+La Bola Negra,cca_nom,Best Adapted Screenplay,15
+Project Hail Mary,cca_nom,Best Adapted Screenplay,15
+All of a Sudden,cca_nom,Best Adapted Screenplay,15
+The Invite,cca_nom,Best Adapted Screenplay,15
+The Odyssey,cca_nom,Best Adapted Screenplay,15
+Dune: Part Three,cca_nom,Best Adapted Screenplay,15
+Digger,cca_nom,Cinematography,5
+Dune: Part Three,cca_nom,Cinematography,5
+La Bola Negra,cca_nom,Cinematography,5
+The Odyssey,cca_nom,Cinematography,5
+Project Hail Mary,cca_nom,Cinematography,5
+Dune: Part Three,cca_nom,Editing,5
+La Bola Negra,cca_nom,Editing,5
+Obsession,cca_nom,Editing,5
+The Odyssey,cca_nom,Editing,5
+Project Hail Mary,cca_nom,Editing,5
+You Can See Everything,cca_nom,Editing,5
+Dune: Part Three,cca_nom,Costume Design,5
+La Bola Negra,cca_nom,Costume Design,5
+The Odyssey,cca_nom,Costume Design,5
+Backrooms,cca_nom,Production Design,5
+Digger,cca_nom,Production Design,5
+Dune: Part Three,cca_nom,Production Design,5
+The Odyssey,cca_nom,Production Design,5
+Project Hail Mary,cca_nom,Production Design,5
+Behemoth!,cca_nom,Score,5
+Godzilla Minus Zero,cca_nom,Score,5
+La Bola Negra,cca_nom,Score,5
+The Odyssey,cca_nom,Score,5
+Project Hail Mary,cca_nom,Score,5
+You Can See Everything,cca_nom,Score,5
+Behemoth!,cca_nom,Song,5
+La Bola Negra,cca_nom,Song,5
+The Odyssey,cca_nom,Song,5
+Toy Story 5,cca_nom,Song,5
+28 Years Later: The Bone Temple,cca_nom,Hair/Makeup,5
+Digger,cca_nom,Hair/Makeup,5
+Dune: Part Three,cca_nom,Hair/Makeup,5
+The Odyssey,cca_nom,Hair/Makeup,5
+Behemoth!,cca_nom,Sound,5
+Dune: Part Three,cca_nom,Sound,5
+Godzilla Minus Zero,cca_nom,Sound,5
+The Odyssey,cca_nom,Sound,5
+Project Hail Mary,cca_nom,Sound,5
+Dune: Part Three,cca_nom,Visual Effects,5
+Godzilla Minus Zero,cca_nom,Visual Effects,5
+The Odyssey,cca_nom,Visual Effects,5
+Project Hail Mary,cca_nom,Visual Effects,5
+Dune: Part Three,cca_nom,Stunt Design,5
+The Further Misadventures of Cliff Booth,cca_nom,Stunt Design,5
+Godzilla Minus Zero,cca_nom,Stunt Design,5
+The Odyssey,cca_nom,Stunt Design,5
+Spider-Man: Brand New Day,cca_nom,Stunt Design,5
+Toy Story 5,cca_nom,Animated Feature,5
+Club Kid,cca_nom,Comedy Feature,5
+The Invite,cca_nom,Comedy Feature,5
+Wild Horse Nine,cca_nom,Comedy Feature,5
+All of a Sudden,cca_nom,Foreign-Language Film,5
+Fatherland,cca_nom,Foreign-Language Film,5
+Fjord,cca_nom,Foreign-Language Film,5
+La Bola Negra,cca_nom,Foreign-Language Film,5
+Possible Love,cca_nom,Foreign-Language Film,5
+All of a Sudden,globes_nom,Best Picture Drama,20
+Club Kid,globes_nom,Best Picture Drama,20
+Fjord,globes_nom,Best Picture Drama,20
+La Bola Negra,globes_nom,Best Picture Drama,20
+The Odyssey,globes_nom,Best Picture Drama,20
+Possible Love,globes_nom,Best Picture Drama,20
+I Play Rocky,globes_nom,Best Picture Musical/Comedy,20
+Obsession,globes_nom,Best Picture Musical/Comedy,20
+Project Hail Mary,globes_nom,Best Picture Musical/Comedy,20
+The Invite,globes_nom,Best Picture Musical/Comedy,20
+Wild Horse Nine,globes_nom,Best Picture Musical/Comedy,20
+Toy Story 5,globes_nom,Best Animated Feature,15
+All of a Sudden,globes_nom,Best Foreign Film,15
+Fatherland,globes_nom,Best Foreign Film,15
+Fjord,globes_nom,Best Foreign Film,15
+La Bola Negra,globes_nom,Best Foreign Film,15
+Possible Love,globes_nom,Best Foreign Film,15
+Possible Love,globes_nom,Best Actress Drama,15
+All of a Sudden,globes_nom,Best Actress Drama,15
+Fjord,globes_nom,Best Actress Drama,15
+The Odyssey,globes_nom,Best Actor Drama,15
+Behemoth!,globes_nom,Best Actor Drama,15
+Primetime,globes_nom,Best Actor Drama,15
+Elsinore,globes_nom,Best Actor Drama,15
+Fjord,globes_nom,Best Actor Drama,15
+Obsession,globes_nom,Best Actress Musical/Comedy,15
+The Invite,globes_nom,Best Actress Musical/Comedy,15
+Artificial,globes_nom,Best Actor Musical/Comedy,15
+Digger,globes_nom,Best Actor Musical/Comedy,15
+Project Hail Mary,globes_nom,Best Actor Musical/Comedy,15
+I Play Rocky,globes_nom,Best Actor Musical/Comedy,15
+Wild Horse Nine,globes_nom,Best Actor Musical/Comedy,15
+The Invite,globes_nom,Best Actor Musical/Comedy,15
+The Invite,globes_nom,Best Supporting Actress,15
+The Odyssey,globes_nom,Best Supporting Actress,15
+Fatherland,globes_nom,Best Supporting Actress,15
+The Odyssey,globes_nom,Best Supporting Actress,15
+All of a Sudden,globes_nom,Best Supporting Actress,15
+Artificial,globes_nom,Best Supporting Actor,15
+La Bola Negra,globes_nom,Best Supporting Actor,15
+The Odyssey,globes_nom,Best Supporting Actor,15
+The Invite,globes_nom,Best Supporting Actor,15
+Wild Horse Nine,globes_nom,Best Supporting Actor,15
+La Bola Negra,globes_nom,Best Director,15
+Digger,globes_nom,Best Director,15
+Wild Horse Nine,globes_nom,Best Director,15
+The Odyssey,globes_nom,Best Director,15
+The Invite,globes_nom,Best Director,15
+La Bola Negra,globes_nom,Best Screenplay,15
+Possible Love,globes_nom,Best Screenplay,15
+All of a Sudden,globes_nom,Best Screenplay,15
+The Invite,globes_nom,Best Screenplay,15
+Wild Horse Nine,globes_nom,Best Screenplay,15
+Artificial,globes_nom,Best Score,15
+Behemoth!,globes_nom,Best Score,15
+The Odyssey,globes_nom,Best Score,15
+Project Hail Mary,globes_nom,Best Score,15
+La Bola Negra,globes_nom,Best Score,15
+Dune: Part Three,globes_nom,Best Score,15
+Toy Story 5,globes_nom,Best Song,15
+La Bola Negra,globes_nom,Best Song,15
+The Odyssey,globes_nom,Best Song,15
+Behemoth!,globes_nom,Best Song,15
+Backrooms,globes_nom,Cinematic and Box Office Achievement,15
+Godzilla Minus Zero,globes_nom,Cinematic and Box Office Achievement,15
+Obsession,globes_nom,Cinematic and Box Office Achievement,15
+The Odyssey,globes_nom,Cinematic and Box Office Achievement,15
+Spider-Man: Brand New Day,globes_nom,Cinematic and Box Office Achievement,15
+Toy Story 5,globes_nom,Cinematic and Box Office Achievement,15
+You Can See Everything,globes_nom,Cinematic and Box Office Achievement,15
+La Bola Negra,gotham_win,Special Category,15
+Obsession,gotham_win,Special Category,15
+Ink,gotham_win,Special Category,15
+Elsinore,gotham_win,Special Category,15
+Project Hail Mary,nbr_win,Top 10 Films,15
+Blue Heron,spirit_nom,International First Feature,5
+Behemoth!,lafca_win,Best Music Score,10
+Backrooms,lafca_win,Best Production Design,10

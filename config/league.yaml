@@ -1,0 +1,60 @@
+# League "dejai" – v4 (24 Nov 2026). IMDb IDs pinned for all 48 films.
+# release = US theatrical release date (checked 24 Nov 2026). Box-office points only for releases on/after 2 Oct 2026.
+# Letterboxd is found via the IMDb ID; Metacritic slugs pinned where the plain title belongs to an older film.
+league: dejai
+season_year: 2026
+owners:
+  Gui:
+    - {title: The Further Misadventures of Cliff Booth, imdb: tt36408401, letterboxd: the-further-mis-adventures-of-cliff-booth, metacritic: the-further-mis-adventures-of-cliff-booth, release: 2026-11-25}
+    - {title: La Bola Negra, imdb: tt35511966, release: 2026-10-16}
+    - {title: "The Hunger Games: Sunrise on the Reaping", imdb: tt32558705}
+    - {title: Backrooms, imdb: tt26657236, release: 2026-05-29}
+    - {title: Godzilla Minus Zero, imdb: tt34384661}
+    - {title: Fatherland, imdb: tt37304295, release: 2026-10-23}
+    - {title: "Spider-Man: Brand New Day", imdb: tt22084616, release: 2026-07-31}
+    - {title: Clayface, imdb: tt34890576}
+  big ellie:
+    - {title: Fjord, imdb: tt35410859}
+    - {title: Toy Story 5, imdb: tt29355505}
+    - {title: Wild Horse Nine, imdb: tt15799564}
+    - {title: "Your Mother, Your Mother, Your Mother", imdb: tt35856037, release: 2026-09-25}
+    - {title: You Can See Everything, imdb: tt45368240}
+    - {title: Possible Love, imdb: tt37803364, release: 2026-10-23}
+    - {title: Werwulf, imdb: tt35514120}
+    - {title: Tenzing, imdb: tt6262770, release: 2026-10-09}
+  esmurff:
+    - {title: "Dune: Part Three", imdb: tt31378509}
+    - {title: Club Kid, imdb: tt38058097}
+    - {title: How to Rob a Bank, imdb: tt35866986, metacritic: how-to-rob-a-bank-2026, release: 2026-11-13}
+    - {title: Paper Tiger, imdb: tt34385689, metacritic: paper-tiger-2026}
+    - {title: Digger, imdb: tt31450459, metacritic: digger-2026}
+    - {title: Clarissa, imdb: tt33335610, release: 2026-12-11}
+    - {title: A Fox Under a Pink Moon, imdb: tt18163224, release: 2026-12-02}
+    - {title: Hershey, imdb: tt17055444, release: 2026-11-25}
+  DoozeyFranco:
+    - {title: The Social Reckoning, imdb: tt37510326}
+    - {title: Obsession, imdb: tt37287335, metacritic: obsession-2025, release: 2026-05-15}
+    - {title: Behemoth!, imdb: tt36415529, metacritic: behemoth-2026}
+    - {title: Artificial, imdb: tt37171180, release: 2026-12-25}
+    - {title: Elsinore, imdb: tt37363222}
+    - {title: I Play Rocky, imdb: tt11995650}
+    - {title: Look Back, imdb: tt39094466, metacritic: look-back-2026, release: 2027-01-15}
+    - {title: The Cat in the Hat, imdb: tt2321555, metacritic: the-cat-in-the-hat-2026}
+  Alfonso:
+    - {title: "Avengers: Doomsday", imdb: tt21357150}
+    - {title: All of a Sudden, imdb: tt36834996, release: 2026-11-25}
+    - {title: Primetime, imdb: tt34206385, release: 2026-09-25}
+    - {title: Ink, imdb: tt37967547, release: 2026-12-11}
+    - {title: NAZA, imdb: tt44766123}
+    - {title: Musk, imdb: tt27041231, release: 2026-10-09}
+    - {title: A Long Winter, imdb: tt38220998, release: 2026-12-04}
+    - {title: Blue Heron, imdb: tt32252801, release: 2026-04-17}
+  Lauti:
+    - {title: The Odyssey, imdb: tt33764258, metacritic: the-odyssey-2026, release: 2026-07-17}
+    - {title: Project Hail Mary, imdb: tt12042730}
+    - {title: The Invite, imdb: tt14173636, release: 2026-06-26}
+    - {title: "28 Years Later: The Bone Temple", imdb: tt32141377, release: 2026-01-16}
+    - {title: Heart of the Beast, imdb: tt7526136, release: 2026-09-25}
+    - {title: "Peaky Blinders: The Immortal Man", imdb: tt15574124, release: 2026-03-06}
+    - {title: Madden, imdb: tt24818230, release: 2026-11-18}
+    - {title: Masters of the Universe, imdb: tt0427340, metacritic: masters-of-the-universe-2026, release: 2026-06-05}
